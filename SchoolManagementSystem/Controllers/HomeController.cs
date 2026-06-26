@@ -15,6 +15,7 @@ namespace SchoolManagementSystem.Controllers
 
         public IActionResult Index()
         {
+            ViewBag.Message = "Welcome Dhananjay";
             return View();
         }
 
